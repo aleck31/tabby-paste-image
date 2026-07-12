@@ -1,6 +1,6 @@
 {
   "name": "tabby-paste-image",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "description": "Paste a clipboard image into an SSH terminal: uploads it via SFTP and types the remote path.",
   "keywords": [
     "tabby-plugin"

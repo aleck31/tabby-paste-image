@@ -29,6 +29,7 @@ module.exports = {
   },
   externals: [
     'fs',
+    'os',
     'path',
     'electron',
     'ngx-toastr',
