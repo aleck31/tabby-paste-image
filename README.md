@@ -79,7 +79,9 @@ Then **fully quit and restart Tabby**. Once loaded, the plugin wraps the paste a
 
 Tabby shows a notification in the bottom-right corner (`Uploading pasted image…` / `Image uploaded: …` for SSH, `Image saved: …` for local).
 
-Images land in `paste-img/` under `/tmp` (macOS/Linux) or `%TEMP%` (Windows), named by timestamp.
+Images are named by timestamp. In an SSH tab they go to `/tmp/paste-img` on the remote host; in a local tab, to `paste-img/` under `/tmp` (macOS/Linux) or `%TEMP%` (Windows).
+
+**Limitation:** SSH to a Windows host isn't supported. Tabby doesn't expose the remote OS, so the remote folder is always the POSIX path `/tmp/paste-img`.
 
 ## Project structure
 
