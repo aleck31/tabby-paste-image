@@ -1,6 +1,6 @@
 {
   "name": "tabby-paste-image",
-  "version": "0.2.0",
+  "version": "0.2.1",
   "description": "Paste a clipboard image into a Tabby terminal: saves it (over SFTP in SSH tabs) and types its path.",
   "keywords": [
     "tabby-plugin"
@@ -23,13 +23,6 @@
     "build": "webpack --mode production",
     "watch": "webpack --mode development --watch",
     "prepublishOnly": "npm run build"
-  },
-  "peerDependencies": {
-    "@angular/common": "^15.0.0",
-    "@angular/core": "^15.0.0",
-    "rxjs": "^7",
-    "tabby-core": "*",
-    "tabby-terminal": "*"
   },
   "devDependencies": {
     "@angular/common": "^15.0.0",

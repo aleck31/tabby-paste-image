@@ -40,7 +40,7 @@ Plugins directory on other platforms — **Linux**: `~/.config/tabby/plugins` ·
 ## Build (from source)
 
 ```bash
-npm install        # Angular 15 / tabby-* peers resolve cleanly, no flags needed
+npm install        # no flags needed
 npm run build      # production bundle -> dist/index.js
 ```
 
